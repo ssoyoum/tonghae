@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>통해 앱 소개 · 통해 앱 프로토타입</title>
+<title>통해 · 중요한 한국어 대화, 미리 준비해요</title>
+<meta name="description" content="월급·집 계약·병원·출입국·은행에서 꼭 확인할 말과 질문을 준비하는 이주민을 위한 한국어 생활 대화 도우미입니다.">
 <link rel="icon" type="image/png" href="icons/favicon-64.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="theme-color" content="#6C4CF1">
@@ -460,6 +461,29 @@ h2.big{font-size:23px;line-height:1.3;margin:0;text-wrap:balance}
   .island,.status{display:none}
 }
 @media (prefers-reduced-motion:reduce){.dots i,.wave i,.rec-dot{animation:none}.switch::after{transition:none}}
+
+/* Public showcase: keep the research tools and older prototype assets separate. */
+.i-hero{padding:clamp(20px,4vw,42px);border:1px solid var(--line);border-radius:30px;background:linear-gradient(125deg,#fff 25%,#f0eaff 100%);gap:clamp(16px,4vw,36px)}
+.showcase-brand{display:flex;align-items:center;gap:16px}
+.showcase-brand img{width:clamp(48px,8vw,68px);height:auto;border-radius:18px}
+.showcase-subtitle{margin:14px 0 0;font-size:clamp(20px,4vw,31px);font-weight:700;line-height:1.4;letter-spacing:-.04em}
+.showcase-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:21px}
+.showcase-actions a,.store-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border-radius:12px;font-weight:700;text-decoration:none;line-height:1.4}
+.showcase-actions .primary,.store-button{background:var(--accent);color:#fff}
+.showcase-actions .secondary,.store-button.secondary{background:var(--surface);border:1px solid var(--line);color:#4529ad}
+.showcase-actions a:focus-visible,.store-button:focus-visible{outline:3px solid #2f1d81;outline-offset:3px}
+.store-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.store-card{padding:22px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+.store-card h3{margin:0 0 8px}
+.store-card p{margin:0 0 16px;color:var(--muted);font-size:14px}
+.store-card .dd{margin-top:12px}
+.showcase-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,3vw,18px);margin:14px 0}
+.showcase-gallery figure{margin:0;padding:clamp(4px,1.5vw,13px);border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}
+.showcase-gallery img{width:min(100%,210px);height:auto;display:block;margin:auto;border-radius:10px}
+.showcase-gallery figcaption{margin:7px 0 2px;font-weight:700;font-size:clamp(11px,2.5vw,14px)}
+.showcase-footer{padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.showcase-footer a{color:#4529ad}
+@media (max-width:520px){.showcase-actions a{flex:1 1 42%}.showcase-actions{gap:8px}.intro{padding-inline:14px}}
 </style>
 <style id="sitStyle">
 /* ---- 상황별 콘텐츠 (SIT) ---- */
@@ -517,12 +541,14 @@ details.dd ul,details.dd ol{margin:8px 0 0;padding-left:18px;font-size:13px;line
 <main class="intro" id="intro">
   <section class="i-hero">
     <div>
-      <p class="i-eyebrow">기획 설명 · 이주노동자 실전 대화 도우미</p>
-      <h1 class="i-logo">통해</h1>
-      <p class="i-lead">집 계약이나 월급 문제처럼 실수 한 번이 큰 손해로 이어지는 대화에서, 무엇을 물어야 하는지 미리 준비해 주고 현장에서는 한국어로 대신 말해 주는 앱입니다.</p>
-      <div class="i-cta">
-        <button class="btn-lg" data-start>앱 체험하기</button>
-        <small>음성 기능은 설치형 앱에서 사용할 수 있습니다.</small>
+      <p class="i-eyebrow">TONGHAE · 한국 생활 대화 도우미</p>
+      <div class="showcase-brand"><img src="icons/icon-192.png" width="68" height="68" alt=""><h1 class="i-logo">통해</h1></div>
+      <p class="showcase-subtitle">중요한 한국어 대화,<br>무슨 말부터 할지 함께 준비해요.</p>
+      <p class="i-lead">밀린 월급부터 집 계약까지. 꼭 물어볼 것을 모국어로 확인하고, 필요한 말을 한국어로 연습해요.</p>
+      <div class="showcase-actions">
+        <a class="primary" href="https://apps.apple.com/kr/app/id6832434690">App Store</a>
+        <a class="secondary" href="https://play.google.com/store/apps/details?id=io.github.ssoyoum.tonghae">Google Play</a>
+        <a class="secondary" href="#preview">앱 화면 보기</a>
       </div>
     </div>
     <div class="demo-line">
@@ -537,6 +563,83 @@ details.dd ul,details.dd ol{margin:8px 0 0;padding-left:18px;font-size:13px;line
     </div>
   </section>
 
+<section class="i-sec">
+    <h2>어떻게 돕나요</h2>
+    <p>준비부터 현장 대화와 AI 연습, 대화 정리까지. 설치형 앱에서 상황을 골라 시작해 보세요.</p>
+    <ol class="i-steps">
+      <li><b>준비</b><p>상황을 고르면 꼭 확인할 체크리스트와 한국어 대본이 모국어 뜻·발음과 함께 나옵니다.</p></li>
+      <li><b>현장</b><p>추천 문장을 누르거나 모국어로 말하면 앱이 한국어로 대신 말하고, 상대의 말은 모국어로 보여줍니다.</p></li>
+      <li><b>정리</b><p>합의한 금액, 놓친 항목, 다음 할 일, 도움 기관을 모국어로 정리해 남깁니다.</p></li>
+      <li><b>연습</b><p>집주인·사장님 역할의 AI와 한국어로 대화하고, 놓친 질문을 확인합니다.</p></li>
+    </ol>
+  </section>
+
+  <section class="i-sec">
+    <h2>기존 방식과 다른 점</h2>
+    <p>초기 기획에서 비교한 내용입니다. 앱은 번역뿐 아니라 대화 준비와 연습을 돕는 데 초점을 맞춥니다.</p>
+    <div class="i-table-wrap"><table class="i-table">
+      <thead><tr><th></th><th>번역 앱</th><th>상담센터·통역</th><th class="us">통해</th></tr></thead>
+      <tbody>
+        <tr><th>무엇을 물어야 하는지</th><td><span class="mark n">없음</span></td><td><span class="mark y">알려줌</span></td><td class="us"><span class="mark y">체크리스트</span></td></tr>
+        <tr><th>집주인·사장님 앞 현장</th><td><span class="mark p">입력 필요</span></td><td><span class="mark n">함께 못 감</span></td><td class="us"><span class="mark y">바로 사용</span></td></tr>
+        <tr><th>한국어로 대신 말하기</th><td><span class="mark p">화면 보여주기</span></td><td><span class="mark n">없음</span></td><td class="us"><span class="mark y">음성(TTS)</span></td></tr>
+        <tr><th>위험 신호 경고</th><td><span class="mark n">없음</span></td><td><span class="mark p">사후 상담</span></td><td class="us"><span class="mark y">실시간</span></td></tr>
+        <tr><th>미리 연습</th><td><span class="mark n">없음</span></td><td><span class="mark n">없음</span></td><td class="us"><span class="mark y">AI 롤플레이</span></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="i-sec">
+    <h2>AI는 이렇게 쓰여요</h2>
+    <p>아래는 초기 프로젝트의 설계도입니다. 설치형 앱의 현재 제공 기능과는 구분됩니다.</p>
+    <div class="flow">
+      <div class="node"><b>상대의 한국어</b><span>스피커폰 또는 대면</span></div><span class="arr">→</span>
+      <div class="node ai"><b>음성 인식 (STT)</b><span>한국어 → 텍스트</span></div><span class="arr">→</span>
+      <div class="node ai"><b>LLM 대화 엔진</b><span>모국어 요약, 다음 답변 추천, 체크리스트 확인</span></div><span class="arr">→</span>
+      <div class="node ai"><b>위험 신호 감지</b><span>규칙 + LLM 이중 확인</span></div><span class="arr">→</span>
+      <div class="node ai"><b>음성 합성 (TTS)</b><span>고른 문장을 한국어로 말하기</span></div>
+    </div>
+    <p class="i-note">안내 문장과 체크리스트는 주택임대차표준계약서, 표준근로계약서, 찾기쉬운 생활법령정보 같은 공식 자료에서만 가져옵니다. 개별 사건의 법률 판단은 하지 않고 상담기관으로 연결합니다.</p>
+  </section>
+
+  <section class="i-sec">
+    <h2>지원 언어와 출시</h2>
+    <p>모바일 앱 안내 기준으로 중국어·베트남어·태국어·크메르어와 한국어 사이의 대화를 지원합니다.</p>
+    <div class="i-langs">
+      <div class="i-lang"><b>中文</b><span>중국어 (간체)</span></div>
+      <div class="i-lang"><b>Tiếng Việt</b><span>베트남어</span></div>
+      <div class="i-lang"><b>ภาษาไทย</b><span>태국어</span></div>
+      <div class="i-lang"><b>ខ្មែរ</b><span>크메르어</span></div>
+    </div>
+    <p class="i-note">금액·날짜는 원본 서류로 다시 확인하세요. 통해는 법률·금융 판단을 대신하지 않습니다.</p>
+  </section>
+
+  <section class="i-sec" id="preview">
+    <h2>앱이 대화를 돕는 세 장면</h2>
+    <p>공개 웹 프로토타입의 베트남어 예시입니다. 현재 모바일 앱 화면과 다를 수 있습니다.</p>
+    <div class="showcase-gallery">
+      <figure><img src="docs/screenshots/05-prep.png" width="780" height="1688" loading="lazy" alt="질문과 체크리스트를 확인하는 준비 화면"><figcaption>미리 준비</figcaption></figure>
+      <figure><img src="docs/screenshots/06-live.png" width="780" height="1688" loading="lazy" alt="현장에서 추천 문장을 선택하는 화면"><figcaption>현장에서 대화</figcaption></figure>
+      <figure><img src="docs/screenshots/07-practice.png" width="780" height="1688" loading="lazy" alt="한국어 롤플레이를 고르는 화면"><figcaption>AI와 연습</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="download" class="i-sec">
+    <p class="eb">iOS · ANDROID</p><h2>휴대폰에서 통해 열기</h2>
+    <p>번역·마이크·AI 연습은 설치형 앱에서 이용할 수 있습니다.</p>
+    <div class="store-grid">
+      <article class="store-card">
+        <h3>iPhone · iPad</h3><p>공식 App Store에서 앱과 최신 화면을 확인하세요.</p>
+        <a class="store-button" href="https://apps.apple.com/kr/app/id6832434690">App Store에서 보기</a>
+        <details class="dd"><summary>기존 TestFlight 안내</summary><p>테스트 초대를 받은 경우 초대 메일을 사용하세요. <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight 받기</a></p></details>
+      </article>
+      <article class="store-card">
+        <h3>Android</h3><p>Google Play에서 설치 가능 여부를 확인하세요.</p>
+        <a class="store-button secondary" href="https://play.google.com/store/apps/details?id=io.github.ssoyoum.tonghae">Google Play에서 보기</a>
+        <details class="dd"><summary>기존 Android 테스트 안내</summary><p>테스터로 등록된 계정은 <a href="https://play.google.com/apps/testing/io.github.ssoyoum.tonghae">테스트 참여 페이지</a>를 이용할 수 있습니다.</p></details>
+      </article>
+    </div>
+  </section>
   <section class="i-sec">
     <h2>왜 필요한가요</h2>
     <p>번역이 정확해도, 무엇을 확인해야 하는지 모르면 피해를 막을 수 없습니다.</p>
@@ -595,66 +698,11 @@ details.dd ul,details.dd ol{margin:8px 0 0;padding-left:18px;font-size:13px;line
   </section>
 
 <!--MF-END-->
-<section class="i-sec">
-    <h2>어떻게 돕나요</h2>
-    <p>기획한 전체 사용 흐름입니다. 현재 중간제출은 대화 준비·문장 재생·번역 연결을 중심으로 개발 중이며, AI 정리·롤플레이는 시제품 단계입니다.</p>
-    <ol class="i-steps">
-      <li><b>준비</b><p>상황을 고르면 꼭 확인할 체크리스트와 한국어 대본이 모국어 뜻·발음과 함께 나옵니다.</p></li>
-      <li><b>현장</b><p>추천 문장을 누르거나 모국어로 말하면 앱이 한국어로 대신 말하고, 상대의 말은 모국어로 보여줍니다.</p></li>
-      <li><b>정리</b><p>합의한 금액, 놓친 항목, 다음 할 일, 도움 기관을 모국어로 정리해 남깁니다.</p></li>
-      <li><b>연습</b><p>AI 집주인·사장님과 영상통화처럼 연습하고, 체크리스트 기준으로 피드백을 받습니다.</p></li>
-    </ol>
-  </section>
-
-  <section class="i-sec">
-    <h2>기존 방식과 다른 점</h2>
-    <p>통해는 말을 옮기는 도구가 아니라, 대화를 준비하고 끝까지 진행하게 돕는 도구입니다.</p>
-    <div class="i-table-wrap"><table class="i-table">
-      <thead><tr><th></th><th>번역 앱</th><th>상담센터·통역</th><th class="us">통해</th></tr></thead>
-      <tbody>
-        <tr><th>무엇을 물어야 하는지</th><td><span class="mark n">없음</span></td><td><span class="mark y">알려줌</span></td><td class="us"><span class="mark y">체크리스트</span></td></tr>
-        <tr><th>집주인·사장님 앞 현장</th><td><span class="mark p">입력 필요</span></td><td><span class="mark n">함께 못 감</span></td><td class="us"><span class="mark y">바로 사용</span></td></tr>
-        <tr><th>한국어로 대신 말하기</th><td><span class="mark p">화면 보여주기</span></td><td><span class="mark n">없음</span></td><td class="us"><span class="mark y">음성(TTS)</span></td></tr>
-        <tr><th>위험 신호 경고</th><td><span class="mark n">없음</span></td><td><span class="mark p">사후 상담</span></td><td class="us"><span class="mark y">실시간</span></td></tr>
-        <tr><th>미리 연습</th><td><span class="mark n">없음</span></td><td><span class="mark n">없음</span></td><td class="us"><span class="mark y">AI 롤플레이</span></td></tr>
-      </tbody>
-    </table></div>
-  </section>
-
-  <section class="i-sec">
-    <h2>AI는 이렇게 쓰여요</h2>
-    <p>목표 구성입니다. 현재 서버는 번역을 제공하며, LLM 대화 엔진·이중 위험 판정은 아직 구현 완료 기능이 아닙니다.</p>
-    <div class="flow">
-      <div class="node"><b>상대의 한국어</b><span>스피커폰 또는 대면</span></div><span class="arr">→</span>
-      <div class="node ai"><b>음성 인식 (STT)</b><span>한국어 → 텍스트</span></div><span class="arr">→</span>
-      <div class="node ai"><b>LLM 대화 엔진</b><span>모국어 요약, 다음 답변 추천, 체크리스트 확인</span></div><span class="arr">→</span>
-      <div class="node ai"><b>위험 신호 감지</b><span>규칙 + LLM 이중 확인</span></div><span class="arr">→</span>
-      <div class="node ai"><b>음성 합성 (TTS)</b><span>고른 문장을 한국어로 말하기</span></div>
-    </div>
-    <p class="i-note">안내 문장과 체크리스트는 주택임대차표준계약서, 표준근로계약서, 찾기쉬운 생활법령정보 같은 공식 자료에서만 가져옵니다. 개별 사건의 법률 판단은 하지 않고 상담기관으로 연결합니다.</p>
-  </section>
-
-  <section class="i-sec">
-    <h2>지원 언어와 출시</h2>
-    <p>국내 체류외국인 국적 1~3위 언어로 시작해 iOS·안드로이드 앱으로 출시합니다.</p>
-    <div class="i-langs">
-      <div class="i-lang"><b>中文</b><span>중국어 (간체)</span></div>
-      <div class="i-lang"><b>Tiếng Việt</b><span>베트남어</span></div>
-      <div class="i-lang"><b>ภาษาไทย</b><span>태국어</span></div>
-    </div>
-    <p class="i-note">인터뷰 참여자를 위해 크메르어(ខ្មែរ, 캄보디아)를 시험 추가했습니다. 번역은 원어민 검수 전 초안입니다.</p>
-  </section>
-
-  <section class="i-end">
-    <div><h2>앱 화면과 설치 안내</h2><p>현재 개발 중인 앱의 화면을 살펴보고 테스트 배포 준비 상태를 확인하세요.</p></div>
-    <button class="btn-lg" data-start>앱 체험하기</button>
-  </section>
-<section id="download" class="i-sec"><p class="eb">ANDROID · iOS</p><h2>통해는 앱에서 사용하세요.</h2><p>지금은 테스트 버전입니다. 모든 기능은 무료이고, 광고·결제·회원가입이 없습니다. 현장 대화 도우미와 함께 AI 연습 상대·대화 정리도 쓸 수 있습니다.</p>
-<div style="display:flex;gap:16px;flex-wrap:wrap;margin:16px 0">
-<div style="flex:1 1 280px;border:1px solid #e3ddff;border-radius:16px;padding:18px 20px"><h3 style="margin:0 0 8px">Android (Google Play 비공개 테스트)</h3><ol style="margin:0 0 12px;padding-left:20px;line-height:1.7"><li>테스터로 등록할 Google 계정 이메일을 <a href="mailto:ssoyoum.dev@gmail.com?subject=%ED%86%B5%ED%95%B4%20Android%20%ED%85%8C%EC%8A%A4%ED%84%B0%20%EC%8B%A0%EC%B2%AD">ssoyoum.dev@gmail.com</a>으로 보내 주세요.</li><li>등록 안내를 받으면 같은 계정으로 아래 참여 링크를 열고 <b>테스터 되기</b>를 누릅니다.</li><li>Google Play에서 <b>통해</b>를 설치합니다.</li></ol><p style="display:flex;gap:10px;flex-wrap:wrap;margin:0"><a class="btn-lg" href="https://play.google.com/apps/testing/io.github.ssoyoum.tonghae" target="_blank" rel="noopener">테스트 참여 링크</a><a class="btn-lg" href="https://play.google.com/store/apps/details?id=io.github.ssoyoum.tonghae" target="_blank" rel="noopener">Google Play에서 보기</a></p><p style="font-size:14px;opacity:.75;margin:10px 0 0">테스터로 등록되지 않은 계정은 "앱을 찾을 수 없음"이 보일 수 있습니다.</p></div>
-<div style="flex:1 1 280px;border:1px solid #e3ddff;border-radius:16px;padding:18px 20px"><h3 style="margin:0 0 8px">iPhone (TestFlight)</h3><ol style="margin:0 0 12px;padding-left:20px;line-height:1.7"><li>App Store에서 <b>TestFlight</b> 앱을 설치합니다.</li><li>Apple ID 이메일을 <a href="mailto:ssoyoum.dev@gmail.com?subject=%ED%86%B5%ED%95%B4%20iPhone%20%ED%85%8C%EC%8A%A4%ED%84%B0%20%EC%8B%A0%EC%B2%AD">ssoyoum.dev@gmail.com</a>으로 보내 주세요.</li><li>초대 메일이 오면 <b>TestFlight에서 보기</b>를 눌러 통해를 설치합니다.</li></ol><p style="display:flex;gap:10px;flex-wrap:wrap;margin:0"><a class="btn-lg" href="https://apps.apple.com/app/testflight/id899247664" target="_blank" rel="noopener">TestFlight 받기</a></p><p style="font-size:14px;opacity:.75;margin:10px 0 0">누구나 바로 받는 공개 링크는 Apple 베타 심사 뒤 이곳에 올립니다.</p></div>
-</div>
-<p>이 페이지는 서비스 소개와 화면 미리보기용입니다. 번역·마이크·AI 연습 기능은 설치한 앱에서 씁니다. 자동 번역 문장과 콘텐츠는 원어민 검수 전입니다.</p><div style="display:flex;gap:16px;overflow:auto;padding:24px 0"><img style="width:220px;border-radius:20px" src="https://raw.githubusercontent.com/ssoyoum/tonghae/main/screenshots/02-home.png" alt="통해 홈 화면 예시"><img style="width:220px;border-radius:20px" src="https://raw.githubusercontent.com/ssoyoum/tonghae/main/screenshots/03-prep.png" alt="대화 준비 화면 예시"><img style="width:220px;border-radius:20px" src="https://raw.githubusercontent.com/ssoyoum/tonghae/main/screenshots/04-live.png" alt="현장 대화 화면 예시"></div><p><a href="privacy.html">개인정보 처리 안내</a></p></section></main>
+  <footer class="showcase-footer">
+    <p>통해는 2026년 ‘모두의 AI 실험실’ 지원으로 만든 프로젝트입니다.</p>
+    <p><a href="clay/">3D 클레이 홍보 애니메이션</a> · <a href="privacy.html">개인정보 처리방침</a> · <a href="terms.html">이용약관</a> · <a href="https://github.com/ssoyoum/tonghae">GitHub</a></p>
+  </footer>
+</main>
 
 <script id="mfScript">
 (function(){
