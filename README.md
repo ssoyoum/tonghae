@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/15/bc/7b15bc23-e96e-5733-b3f2-f5c7750f72b8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" width="96" height="96" alt="통해 로고">
+  <img src="assets/app/1.0.4/icon.png" width="96" height="96" alt="통해 로고">
   <h1>통해 · Tonghae</h1>
   <p><strong>중요한 한국어 대화, 무슨 말부터 할지 함께 준비해요.</strong></p>
   <p>한국에 사는 이주민을 위한 생활 대화 도우미</p>
@@ -14,12 +14,12 @@
 
 월급이 밀렸을 때 어떤 날짜와 금액을 확인해야 할까요? 집 계약을 앞두고 보증금 반환은 어떻게 물어봐야 할까요? 통해는 한국어 문장을 번역하는 데서 그치지 않고, **무엇을 확인하고 어떻게 말할지**부터 안내합니다.
 
-| 미리 준비 | 현장에서 대화 | 대화 점검 |
+| 미리 준비 | 현장에서 대화 | AI 연습 |
 |:---:|:---:|:---:|
-| <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/2a/d6/992ad68c-87c2-4cbe-170b-401a449a750a/4-prep.png/640x960bb.jpg" width="200" alt="상황별 체크리스트 화면"> | <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/ce/93/35ce933a-7ba8-132d-ee66-28ef4418ae52/5-live.png/640x960bb.jpg" width="200" alt="대화 모드 화면"> | <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/16/52/cc1652e5-0c4a-176a-8fb6-68f15295a74f/6-check.png/640x960bb.jpg" width="200" alt="대화에서 확인한 내용과 다음 질문을 점검하는 화면"> |
-| 상황별 체크리스트와 한국어 표현을 모국어와 함께 확인해요. | 말할 문장을 골라 한국어 음성으로 들려주고, 상대의 답을 모국어로 읽어요. | 확인한 내용과 아직 물어보지 않은 질문을 한눈에 확인해요. |
+| <img src="assets/app/1.0.4/prep.png" width="200" alt="상황별 체크리스트 화면"> | <img src="assets/app/1.0.4/live.png" width="200" alt="대화 모드 화면"> | <img src="assets/app/1.0.4/practice.png" width="200" alt="AI와 대화하는 연습 화면"> |
+| 상황별 체크리스트와 한국어 표현을 모국어와 함께 확인해요. | 준비한 한국어 문장을 음성으로 들려주고, 필요한 내용을 입력해요. | 실제 상황을 앞두고 상대 역할을 맡은 AI와 미리 연습해요. |
 
-*이미지는 [한국 App Store](https://apps.apple.com/kr/app/id6832434690)에 등록된 iPhone 화면입니다.*
+*iPhone용 통해 1.0.4의 실제 앱 화면입니다. AI 연습 속 인물과 답변은 가상의 대화 예시입니다.*
 
 ## 모바일 앱에서 할 수 있는 일
 
