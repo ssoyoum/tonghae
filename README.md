@@ -50,3 +50,22 @@
 | `screenshots/` | README용 화면 캡처 |
 
 2026 모두의 AI 실험실 AI 서비스 개발 프로젝트 제출용으로 만들었습니다.
+
+## 팀 · 기여
+
+- 박소영 — 기획, 서버/백엔드(API·RAG·번역·음성), 모바일 빌드 파이프라인 및 iOS 배포, 다국어, 문서 등
+- 김다영 — 앱 화면 UI/UX·디자인(시안 G), 프론트엔드, 안드로이드 테스터 운영·배포, 다국어, 문서 등
+
+## 저작권 안내 (Copyright)
+
+© 2026 통해(Tonghae) 팀. All rights reserved.
+
+이 저장소는 모두의 AI 실험실 제출용 공개(쇼케이스) 저장소입니다. 여기에 담긴 코드·디자인·화면·문구·이미지의 저작권은 통해 팀과 각 기여자에게 있습니다.
+
+- 학습·참고 목적의 열람은 환영합니다.
+- 코드·디자인·에셋의 무단 복제, 재배포, 상업적 이용, 2차적 저작물 작성을 금합니다.
+- 전체 개발 소스와 작업 이력(커밋·PR)은 비공개 저장소에서 관리됩니다. 이 공개 저장소는 배포 프로토타입과 소개 문서만 담고 있습니다.
+
+---
+
+This repository is a public showcase for the "모두의 AI 실험실" submission. All code, design, UI, copy, and images are © 2026 the Tonghae team and its contributors. All rights reserved. You are welcome to view this for learning or reference, but copying, redistribution, commercial use, or derivative works are not permitted without written permission. The full development source and history are kept in a private repository.
