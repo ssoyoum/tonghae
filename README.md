@@ -32,7 +32,7 @@
 
 ## 프로젝트 자료
 
-- [프로젝트 소개 웹페이지](https://ssoyoum.github.io/tonghae/) · [통해 앱 시연 영상 (김다영, 1분 22초)](https://www.youtube.com/watch?v=-R_XJaRdVTk)
+- [프로젝트 소개 웹페이지](https://ssoyoum.github.io/tonghae/) · [통해 앱 시연 영상 (1분 22초)](https://www.youtube.com/watch?v=-R_XJaRdVTk)
 - [공개 프로토타입 화면 모음](docs/screenshots/) · [초기 화면 캡처](screenshots/)
 - [개인정보 처리방침](https://ssoyoum.github.io/tonghae/privacy.html) · [이용약관](https://ssoyoum.github.io/tonghae/terms.html)
 
