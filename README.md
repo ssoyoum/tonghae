@@ -33,7 +33,7 @@
 ## 프로젝트 자료
 
 - [프로젝트 소개 웹페이지](https://ssoyoum.github.io/tonghae/) · [통해 앱 시연 영상 (1분 22초)](https://www.youtube.com/watch?v=-R_XJaRdVTk)
-- [공개 프로토타입 화면 모음](docs/screenshots/) · [초기 화면 캡처](screenshots/)
+- [공개 프로토타입 화면 모음](docs/screenshots/)
 - [개인정보 처리방침](https://ssoyoum.github.io/tonghae/privacy.html) · [이용약관](https://ssoyoum.github.io/tonghae/terms.html)
 
 **팀 통해**의 공개 쇼케이스입니다. 이 저장소는 프로젝트 소개·공개 웹 프로토타입 자료를 담고 있으며, 출시 앱과 운영 서버의 소스는 포함하지 않습니다.
